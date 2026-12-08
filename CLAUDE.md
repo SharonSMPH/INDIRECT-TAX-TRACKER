@@ -36,6 +36,10 @@ Project Zero, Project Engine, Tax Notice, Tax Compliance, Audits, Admin, SOPs/ P
 - Built automations 1 and 2 above.
 - Moved the 19 items already marked Complete to the archive, each into its matching project group. Their Date Completed is blank because the actual completion dates aren't known.
 - Active board: 33 items, none Complete. Archive: 19 items.
+- **Reversed later the same day at the user's request:** all 19 items were moved back to their original groups on the active board so the team can review them on 2026-12-09. Active board: 52 items. Archive: empty.
+  - These items have a blank Date Completed, so the auto-archive automation will not move them.
+  - If anyone sets an item to Complete (even again), the date is stamped and the item archives at 9 AM the next day.
+  - **Pending:** after the team review, archive whichever items the team confirms.
 - Data issues to review on the active board (not changed):
   - Several Open items have End Dates in Jul–Oct 2026 that have passed. Examples: ECM Enterprise Solution, Project Zero - Initial Tax Engine Design, Factura, Sharepoint Hierarchy Design, Audit Strategy & SOP, Major COGS Repository, Project Engine - Build.
   - Personal Property & Real Estate Tax Build Out is Open but shows 75% complete.
