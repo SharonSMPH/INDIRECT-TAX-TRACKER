@@ -1,0 +1,47 @@
+# Indirect Tax Tracker — Project Context
+
+## Purpose
+The monday.com board the Tax Team uses to track indirect tax work. Internal stakeholders, especially the director, use it to see at a glance what each project is and what stage it's at. The board shows **active items only**. Completed work goes to a separate archive board so the history is kept.
+
+## Boards (workspace: Tax Team, id 13010188)
+| Board | ID | URL |
+|---|---|---|
+| Indirect Tax Tracker (active) | 18442788969 | https://mvetpartners.monday.com/boards/18442788969 |
+| Indirect Tax Tracker - Archive | 18443316371 | https://mvetpartners.monday.com/boards/18443316371 |
+
+- The archive is a copy of the active board's **structure** (same columns, column IDs and groups), so moved items keep all their values.
+- Each board's description links to the other board.
+
+## Key columns (same IDs on both boards)
+- Status `color_mm9qjjv8`: Open / In Progress / Ongoing / Complete
+- Responsible Party `text_mm9qqv39` (free text, not a People column)
+- Project Name `dropdown_mm9qts5h` (an AI automation fills it in from the item name)
+- Priority `color_mm9qpeaw`, % Complete `numeric_mm9q20tm`, End Date `date_mm9q9k8x`
+- **Date Completed `date_mm9vw663`** (added 2026-12-08): set automatically when Status becomes Complete
+
+## Groups (10 project areas, same IDs on both boards)
+Project Zero, Project Engine, Tax Notice, Tax Compliance, Audits, Admin, SOPs/ Process Improvement, Field Management/ Risk Mitigation, AI Build, Recruiting/ Resource Building
+
+## Automations on the active board
+1. **Stamp completion date** (workflow 7927884075): when Status changes to Complete → set Date Completed to today.
+2. **Auto-archive with 1-day delay** (workflow 7927887493): when Date Completed arrives + 1 day (9:00 AM America/Chicago), if Status is still Complete → move the item to the Archive board.
+   - The delay gives the team a day to reopen an item before it moves.
+   - **Known limitation:** the move action can only send items to one fixed group, so auto-archived items land in the archive's **Project Zero** group. The Project Name column still shows each item's real project.
+3. Two older AI automations that fill in Project Name.
+
+## Session log
+### 2026-12-08
+- Added the Date Completed column to the active board.
+- Created the archive board by duplicating the active board's structure. Wrote descriptions on both boards that link to each other.
+- Built automations 1 and 2 above.
+- Moved the 19 items already marked Complete to the archive, each into its matching project group. Their Date Completed is blank because the actual completion dates aren't known.
+- Active board: 33 items, none Complete. Archive: 19 items.
+- Data issues to review on the active board (not changed):
+  - Several Open items have End Dates in Jul–Oct 2026 that have passed. Examples: ECM Enterprise Solution, Project Zero - Initial Tax Engine Design, Factura, Sharepoint Hierarchy Design, Audit Strategy & SOP, Major COGS Repository, Project Engine - Build.
+  - Personal Property & Real Estate Tax Build Out is Open but shows 75% complete.
+  - Two archived items were Complete but showed 0% (Observations/Risk ID, Income/Indirect Blurred Lines).
+
+## Open ideas / next steps
+- Put auto-archived items in their project groups: either one move automation per project group, or a "group by Project Name" view on the archive.
+- Add a director summary dashboard (counts by Status/Priority, overdue items) on the active board.
+- If owners should get notifications, consider replacing Responsible Party (text) with a People column.
