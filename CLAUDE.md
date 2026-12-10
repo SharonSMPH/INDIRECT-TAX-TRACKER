@@ -8,6 +8,7 @@ The monday.com board the Tax Team uses to track indirect tax work. Internal stak
 |---|---|---|
 | Indirect Tax Tracker (active) | 18442788969 | https://mvetpartners.monday.com/boards/18442788969 |
 | Indirect Tax Tracker - Archive | 18443316371 | https://mvetpartners.monday.com/boards/18443316371 |
+| PREVIEW - Capacity Planning (private, temporary) | 18443666274 | https://mvetpartners.monday.com/boards/18443666274 |
 
 - The archive is a copy of the active board's **structure** (same columns, column IDs and groups), so moved items keep all their values.
 - Each board's description links to the other board.
@@ -54,6 +55,12 @@ Project Zero, Project Engine, Tax Notice, Tax Compliance, Audits, Admin, SOPs/ P
   - Active item counts: Sharon 12, Amanda 11, Dave 10, Matt 6, Ryan 1. Critical/High items: Amanda 7, Matt 2, Sharon 2, Dave 1, Ryan 1.
   - Two new items have no Priority: Sales Tax Risk Review, Follow up with AZ notice- need POA.
 - Sharon then asked how to capture helpers (e.g. Matt leads Use Tax Analysis/SAAS Review at 10 hrs/week, Sharon helps 5). Recommendation went back to **one hours column per person** (Sharon, Matt, Dave, Amanda, Ryan): Responsible Party stays the single accountable lead, and anyone spending time on an item enters hours in their own column. Still not built.
+- **Archived the 19 Complete items** at Sharon's request (the pending item from 12-08): each moved to its matching project group on the Archive board. Active board: 40 items, none Complete. Archive: 19. Their Date Completed is still blank.
+- **Built a private capacity preview** (the real tracker was not touched):
+  - Board "PREVIEW - Capacity Planning (sample hours)", id 18443666274, private, https://mvetpartners.monday.com/boards/18443666274. A copy of the 40 active items (name, group, Status, Responsible Party, Priority, End Date) built from scratch so no automations came along. Adds Sharon/Matt/Dave/Amanda/Ryan Hrs columns and a Total Hrs formula.
+  - Hours are **placeholders**: lead gets Critical 8, High 6, Medium 4, Low 2, no priority 3. Use Tax Analysis/SAAS Review shows Matt 10 + Sharon 5 as the shared-work example.
+  - Private dashboard "PREVIEW - Capacity Dashboard (sample hours)", id 40922306: one hours total per person plus a chart of hours by Priority per person. Rendering not checked visually.
+  - Delete both once the design is approved and built on the real board.
 - **Open decisions:** hours per week vs total remaining hours; who supplies the estimates.
 
 ## Open ideas / next steps
