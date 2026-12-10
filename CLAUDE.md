@@ -50,7 +50,10 @@ Project Zero, Project Engine, Tax Notice, Tax Compliance, Audits, Admin, SOPs/ P
 - Board check (nothing changed on the board): 57 items, 19 Complete (still awaiting team review), 38 active. Two groups were added since 12-08: **Trackers** and **IPO Readiness** (12 groups now; neither has a Project Name dropdown label).
 - Key finding: 16 of the 38 active items have more than one name in Responsible Party (e.g. "Matt/Sharon/Dave"), so one hours number per item cannot be attributed to a person.
 - Recommended design (proposed to Sharon, **not built yet**): one hours column per person (Sharon, Matt, Dave, Amanda, Ryan), column totals on the board, plus a small dashboard (hours by person, filtered by Priority). Alternative: People column + single Effort column + Workload widget.
-- **Open decisions:** hours per week vs total remaining hours; which names get a column; who supplies the estimates.
+- **Later the same day:** Sharon changed Responsible Party to a single name on every item (verified: 59 items, 19 Complete, 40 active, none shared). This replaces the per-person-columns recommendation with a simpler one: **one Est. Hours column** plus a dashboard chart of hours by Responsible Party, stacked by Priority. Still not built.
+  - Active item counts: Sharon 12, Amanda 11, Dave 10, Matt 6, Ryan 1. Critical/High items: Amanda 7, Matt 2, Sharon 2, Dave 1, Ryan 1.
+  - Two new items have no Priority: Sales Tax Risk Review, Follow up with AZ notice- need POA.
+- **Open decisions:** hours per week vs total remaining hours; who supplies the estimates.
 
 ## Open ideas / next steps
 - Put auto-archived items in their project groups: either one move automation per project group, or a "group by Project Name" view on the archive.
