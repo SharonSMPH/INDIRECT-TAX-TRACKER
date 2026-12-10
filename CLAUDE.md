@@ -73,6 +73,7 @@ Project Zero, Project Engine, Tax Notice, Tax Compliance, Audits, Admin, SOPs/ P
   - Dashboard "Indirect Tax Capacity Dashboard", id 40923785, public in the Tax Team workspace: hours total per person, hours by Priority per person, items led per person by Priority. Rendering not checked visually.
   - Tracker now has 43 items (3 added by the team during the day).
 - Sharon deleted the first preview board (18443666274). Built a **second private preview** to show Ryan: board "PREVIEW - Indirect Tax Tracker with Capacity (sample hours)", id 18443680164, https://mvetpartners.monday.com/boards/18443680164, with all tracker columns except Subitems, the 43 current items, and placeholder hours (lead gets Critical 8, High 6, Medium 4, Low 2, none 3; Use Tax Analysis/SAAS Review shows Matt 10 + Sharon 5). Responsible Party is plain text there to avoid sending the team another round of assignment notifications. Private dashboard "PREVIEW - Capacity Dashboard (sample hours)", id 40923856. The first preview dashboard (40922306) may still exist.
+- Added "Hours per week by project, per person" to the preview dashboard 40923856 (hours summed by board group, the 10 project areas with items). Not yet added to the real Indirect Tax Capacity Dashboard (40923785).
 - **Still open:** the team enters hour estimates; delete preview board 18443680164 and preview dashboards 40923856 and 40922306 when no longer needed.
 
 ## Open ideas / next steps
