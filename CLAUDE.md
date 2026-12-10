@@ -19,8 +19,8 @@ The monday.com board the Tax Team uses to track indirect tax work. Internal stak
 - Priority `color_mm9qpeaw`, % Complete `numeric_mm9q20tm`, End Date `date_mm9q9k8x`
 - **Date Completed `date_mm9vw663`** (added 2026-12-08): set automatically when Status becomes Complete
 
-## Groups (10 project areas, same IDs on both boards)
-Project Zero, Project Engine, Tax Notice, Tax Compliance, Audits, Admin, SOPs/ Process Improvement, Field Management/ Risk Mitigation, AI Build, Recruiting/ Resource Building
+## Groups (active board has 12; the first 10 exist on both boards with the same IDs)
+Project Zero, Project Engine, Tax Notice, Tax Compliance, Audits, Admin, SOPs/ Process Improvement, Field Management/ Risk Mitigation, AI Build, Recruiting/ Resource Building, plus Trackers and IPO Readiness (active board only, added after 12-08)
 
 ## Automations on the active board
 1. **Stamp completion date** (workflow 7927884075): when Status changes to Complete → set Date Completed to today.
@@ -44,6 +44,13 @@ Project Zero, Project Engine, Tax Notice, Tax Compliance, Audits, Admin, SOPs/ P
   - Several Open items have End Dates in Jul–Oct 2026 that have passed. Examples: ECM Enterprise Solution, Project Zero - Initial Tax Engine Design, Factura, Sharepoint Hierarchy Design, Audit Strategy & SOP, Major COGS Repository, Project Engine - Build.
   - Personal Property & Real Estate Tax Build Out is Open but shows 75% complete.
   - Two archived items were Complete but showed 0% (Observations/Risk ID, Income/Indirect Blurred Lines).
+
+### 2026-12-10
+- Ryan (Sharon's boss) asked for **capacity planning** on the tracker: estimated effort per task so he can see who is overloaded, who has room, and whether hours line up with priorities.
+- Board check (nothing changed on the board): 57 items, 19 Complete (still awaiting team review), 38 active. Two groups were added since 12-08: **Trackers** and **IPO Readiness** (12 groups now; neither has a Project Name dropdown label).
+- Key finding: 16 of the 38 active items have more than one name in Responsible Party (e.g. "Matt/Sharon/Dave"), so one hours number per item cannot be attributed to a person.
+- Recommended design (proposed to Sharon, **not built yet**): one hours column per person (Sharon, Matt, Dave, Amanda, Ryan), column totals on the board, plus a small dashboard (hours by person, filtered by Priority). Alternative: People column + single Effort column + Workload widget.
+- **Open decisions:** hours per week vs total remaining hours; which names get a column; who supplies the estimates.
 
 ## Open ideas / next steps
 - Put auto-archived items in their project groups: either one move automation per project group, or a "group by Project Name" view on the archive.
