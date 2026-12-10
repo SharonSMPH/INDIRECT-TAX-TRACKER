@@ -13,9 +13,10 @@ The monday.com board the Tax Team uses to track indirect tax work. Internal stak
 - The archive is a copy of the active board's **structure** (same columns, column IDs and groups), so moved items keep all their values.
 - Each board's description links to the other board.
 
-## Key columns (same IDs on both boards)
+## Key columns (same IDs on both boards unless noted)
 - Status `color_mm9qjjv8`: Open / In Progress / Ongoing / Complete
-- Responsible Party `text_mm9qqv39` (free text, not a People column)
+- Responsible Party: People column, `multiple_person_mm9x1rr5` on the tracker and `multiple_person_mm9x13pm` on the archive (added 2026-12-10). The old text column `text_mm9qqv39` is kept as "Responsible Party (old text)" until Sharon approves deleting it.
+- Hours per week per person and Total Hrs (added 2026-12-10): IDs differ between boards, see the 2026-12-10 log.
 - Project Name `dropdown_mm9qts5h` (an AI automation fills it in from the item name)
 - Priority `color_mm9qpeaw`, % Complete `numeric_mm9q20tm`, End Date `date_mm9q9k8x`
 - **Date Completed `date_mm9vw663`** (added 2026-12-08): set automatically when Status becomes Complete
@@ -64,9 +65,15 @@ Project Zero, Project Engine, Tax Notice, Tax Compliance, Audits, Admin, SOPs/ P
 - Sharon confirmed the real board should only gain columns, and narrowed the design: **no hours column for Ryan** (Sharon, Dave, Matt, Amanda only). Ryan Hrs was removed from the preview board and Total Hrs rebuilt; the "Ryan - hours per week" widget on the preview dashboard is now orphaned.
 - Sharon asked to make Responsible Party a **People column** like Owner (`multiple_person_mm9t1re`) on the New Location Tracker (board 18443146288). Proposed, not built: add a People column, fill it from the text names, then drop the text column after Sharon checks it. Likely accounts: Sharon Song 119906638, Matt Arnold 101935259, Dave Vervaecke 77069117, Amanda Vann 106620905; Ryan is probably Ryan Veters 74983852 (board subscriber) but **unconfirmed**.
   - Any new column must also be added to the Archive board or archived items lose those values.
-- **Open decisions:** hours per week vs total remaining hours; who supplies the estimates.
+- **Built capacity planning on the real boards** after Sharon approved (Ryan confirmed as Ryan Veters). Nothing existing was removed.
+  - Tracker: new People column Responsible Party `multiple_person_mm9x1rr5`; hours columns (hours per week) Sharon `numeric_mm9xvvb7`, Dave `numeric_mm9xbvsb`, Matt `numeric_mm9xt1rf`, Amanda `numeric_mm9x4tha`; Total Hrs formula `formula_mm9xj24v`. Hours start blank.
+  - Archive: same columns added, but monday would not allow reusing the IDs: people `multiple_person_mm9x13pm`, hours `numeric_mm9xsnhd` (Sharon), `numeric_mm9x1fp7` (Dave), `numeric_mm9x4581` (Matt), `numeric_mm9xc810` (Amanda), total `formula_mm9xapkv`. **Untested:** whether an archive move carries these new columns' values across, since the IDs differ.
+  - People column filled from the text names on all 43 tracker items and 19 archive items, verified, none unmapped.
+  - Old text column `text_mm9qqv39` renamed "Responsible Party (old text)" on both boards. **Pending:** delete it once Sharon has checked the people column.
+  - Dashboard "Indirect Tax Capacity Dashboard", id 40923785, public in the Tax Team workspace: hours total per person, hours by Priority per person, items led per person by Priority. Rendering not checked visually.
+  - Tracker now has 43 items (3 added by the team during the day).
+- **Still open:** the team enters hour estimates; delete the preview board 18443666274 and preview dashboard 40922306 when no longer needed.
 
 ## Open ideas / next steps
 - Put auto-archived items in their project groups: either one move automation per project group, or a "group by Project Name" view on the archive.
 - Add a director summary dashboard (counts by Status/Priority, overdue items) on the active board.
-- If owners should get notifications, consider replacing Responsible Party (text) with a People column.
