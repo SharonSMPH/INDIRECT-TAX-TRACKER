@@ -61,6 +61,9 @@ Project Zero, Project Engine, Tax Notice, Tax Compliance, Audits, Admin, SOPs/ P
   - Hours are **placeholders**: lead gets Critical 8, High 6, Medium 4, Low 2, no priority 3. Use Tax Analysis/SAAS Review shows Matt 10 + Sharon 5 as the shared-work example.
   - Private dashboard "PREVIEW - Capacity Dashboard (sample hours)", id 40922306: one hours total per person plus a chart of hours by Priority per person. Rendering not checked visually.
   - Delete both once the design is approved and built on the real board.
+- Sharon confirmed the real board should only gain columns, and narrowed the design: **no hours column for Ryan** (Sharon, Dave, Matt, Amanda only). Ryan Hrs was removed from the preview board and Total Hrs rebuilt; the "Ryan - hours per week" widget on the preview dashboard is now orphaned.
+- Sharon asked to make Responsible Party a **People column** like Owner (`multiple_person_mm9t1re`) on the New Location Tracker (board 18443146288). Proposed, not built: add a People column, fill it from the text names, then drop the text column after Sharon checks it. Likely accounts: Sharon Song 119906638, Matt Arnold 101935259, Dave Vervaecke 77069117, Amanda Vann 106620905; Ryan is probably Ryan Veters 74983852 (board subscriber) but **unconfirmed**.
+  - Any new column must also be added to the Archive board or archived items lose those values.
 - **Open decisions:** hours per week vs total remaining hours; who supplies the estimates.
 
 ## Open ideas / next steps
