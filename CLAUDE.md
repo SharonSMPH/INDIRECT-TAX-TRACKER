@@ -53,6 +53,7 @@ Project Zero, Project Engine, Tax Notice, Tax Compliance, Audits, Admin, SOPs/ P
 - **Later the same day:** Sharon changed Responsible Party to a single name on every item (verified: 59 items, 19 Complete, 40 active, none shared). This replaces the per-person-columns recommendation with a simpler one: **one Est. Hours column** plus a dashboard chart of hours by Responsible Party, stacked by Priority. Still not built.
   - Active item counts: Sharon 12, Amanda 11, Dave 10, Matt 6, Ryan 1. Critical/High items: Amanda 7, Matt 2, Sharon 2, Dave 1, Ryan 1.
   - Two new items have no Priority: Sales Tax Risk Review, Follow up with AZ notice- need POA.
+- Sharon then asked how to capture helpers (e.g. Matt leads Use Tax Analysis/SAAS Review at 10 hrs/week, Sharon helps 5). Recommendation went back to **one hours column per person** (Sharon, Matt, Dave, Amanda, Ryan): Responsible Party stays the single accountable lead, and anyone spending time on an item enters hours in their own column. Still not built.
 - **Open decisions:** hours per week vs total remaining hours; who supplies the estimates.
 
 ## Open ideas / next steps
