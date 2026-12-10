@@ -8,7 +8,7 @@ The monday.com board the Tax Team uses to track indirect tax work. Internal stak
 |---|---|---|
 | Indirect Tax Tracker (active) | 18442788969 | https://mvetpartners.monday.com/boards/18442788969 |
 | Indirect Tax Tracker - Archive | 18443316371 | https://mvetpartners.monday.com/boards/18443316371 |
-| PREVIEW - Capacity Planning (private, temporary) | 18443666274 | https://mvetpartners.monday.com/boards/18443666274 |
+| PREVIEW - Indirect Tax Tracker with Capacity (private, temporary) | 18443680164 | https://mvetpartners.monday.com/boards/18443680164 |
 
 - The archive is a copy of the active board's **structure** (same columns, column IDs and groups), so moved items keep all their values.
 - Each board's description links to the other board.
@@ -72,7 +72,8 @@ Project Zero, Project Engine, Tax Notice, Tax Compliance, Audits, Admin, SOPs/ P
   - Old text column `text_mm9qqv39` renamed "Responsible Party (old text)" on both boards. **Pending:** delete it once Sharon has checked the people column.
   - Dashboard "Indirect Tax Capacity Dashboard", id 40923785, public in the Tax Team workspace: hours total per person, hours by Priority per person, items led per person by Priority. Rendering not checked visually.
   - Tracker now has 43 items (3 added by the team during the day).
-- **Still open:** the team enters hour estimates; delete the preview board 18443666274 and preview dashboard 40922306 when no longer needed.
+- Sharon deleted the first preview board (18443666274). Built a **second private preview** to show Ryan: board "PREVIEW - Indirect Tax Tracker with Capacity (sample hours)", id 18443680164, https://mvetpartners.monday.com/boards/18443680164, with all tracker columns except Subitems, the 43 current items, and placeholder hours (lead gets Critical 8, High 6, Medium 4, Low 2, none 3; Use Tax Analysis/SAAS Review shows Matt 10 + Sharon 5). Responsible Party is plain text there to avoid sending the team another round of assignment notifications. Private dashboard "PREVIEW - Capacity Dashboard (sample hours)", id 40923856. The first preview dashboard (40922306) may still exist.
+- **Still open:** the team enters hour estimates; delete preview board 18443680164 and preview dashboards 40923856 and 40922306 when no longer needed.
 
 ## Open ideas / next steps
 - Put auto-archived items in their project groups: either one move automation per project group, or a "group by Project Name" view on the archive.
