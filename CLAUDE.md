@@ -74,6 +74,12 @@ Project Zero, Project Engine, Tax Notice, Tax Compliance, Audits, Admin, SOPs/ P
   - Tracker now has 43 items (3 added by the team during the day).
 - Sharon deleted the first preview board (18443666274). Built a **second private preview** to show Ryan: board "PREVIEW - Indirect Tax Tracker with Capacity (sample hours)", id 18443680164, https://mvetpartners.monday.com/boards/18443680164, with all tracker columns except Subitems, the 43 current items, and placeholder hours (lead gets Critical 8, High 6, Medium 4, Low 2, none 3; Use Tax Analysis/SAAS Review shows Matt 10 + Sharon 5). Responsible Party is plain text there to avoid sending the team another round of assignment notifications. Private dashboard "PREVIEW - Capacity Dashboard (sample hours)", id 40923856. The first preview dashboard (40922306) may still exist.
 - Added "Hours per week by project, per person" to the preview dashboard 40923856 (hours summed by board group, the 10 project areas with items). Not yet added to the real Indirect Tax Capacity Dashboard (40923785).
+
+### 2026-12-11
+- Sharon approved the preview and asked to publish to the live board, keep hours already entered, and fill the rest with the preview's assumption.
+  - Live tracker (46 items now): filled placeholder hours on the **34 items with no hours at all** (lead's column: Critical 8, High 6, Medium 4, Low 2, none 3). **11 items that already had hours were not touched.** Factura - Invoice Line Item Confirmation got none (Responsible Party is Ryan Veters + Matt Arnold; Ryan has no hours column).
+  - Added "Hours per week by project, per person" (by board group) to the live Indirect Tax Capacity Dashboard 40923785.
+  - **Unit mismatch to resolve:** the team's own entries look like total project hours (e.g. Alignment of sales tax filings: Matt 500, Sharon 300; Use Tax Analysis/SAAS Review: Matt 250), while the placeholders are on a per-week scale (2-8). Totals after the fill: Matt 959, Sharon 582, Amanda 243, Dave 208, dominated by the team's entries. Column descriptions and dashboard titles still say "hours per week".
 - **Still open:** the team enters hour estimates; delete preview board 18443680164 and preview dashboards 40923856 and 40922306 when no longer needed.
 
 ## Open ideas / next steps
