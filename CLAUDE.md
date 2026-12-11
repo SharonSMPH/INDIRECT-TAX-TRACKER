@@ -80,6 +80,7 @@ Project Zero, Project Engine, Tax Notice, Tax Compliance, Audits, Admin, SOPs/ P
   - Live tracker (46 items now): filled placeholder hours on the **34 items with no hours at all** (lead's column: Critical 8, High 6, Medium 4, Low 2, none 3). **11 items that already had hours were not touched.** Factura - Invoice Line Item Confirmation got none (Responsible Party is Ryan Veters + Matt Arnold; Ryan has no hours column).
   - Added "Hours per week by project, per person" (by board group) to the live Indirect Tax Capacity Dashboard 40923785.
   - **Unit mismatch to resolve:** the team's own entries look like total project hours (e.g. Alignment of sales tax filings: Matt 500, Sharon 300; Use Tax Analysis/SAAS Review: Matt 250), while the placeholders are on a per-week scale (2-8). Totals after the fill: Matt 959, Sharon 582, Amanda 243, Dave 208, dominated by the team's entries. Column descriptions and dashboard titles still say "hours per week".
+- Sharon asked for a **Project Hours** field: the estimate of how long the whole project will take. Added a blank numbers column after Priority: `numeric_mm9y7dh4` on the tracker, `numeric_mm9yrghy` on the archive. Not filled, not yet on the dashboard. The per-person columns were not changed, so the unit mismatch above is still open (the team's large entries may really be project totals that belong in Project Hours).
 - **Still open:** the team enters hour estimates; delete preview board 18443680164 and preview dashboards 40923856 and 40922306 when no longer needed.
 
 ## Open ideas / next steps
