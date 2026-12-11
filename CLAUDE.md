@@ -81,6 +81,11 @@ Project Zero, Project Engine, Tax Notice, Tax Compliance, Audits, Admin, SOPs/ P
   - Added "Hours per week by project, per person" (by board group) to the live Indirect Tax Capacity Dashboard 40923785.
   - **Unit mismatch to resolve:** the team's own entries look like total project hours (e.g. Alignment of sales tax filings: Matt 500, Sharon 300; Use Tax Analysis/SAAS Review: Matt 250), while the placeholders are on a per-week scale (2-8). Totals after the fill: Matt 959, Sharon 582, Amanda 243, Dave 208, dominated by the team's entries. Column descriptions and dashboard titles still say "hours per week".
 - Sharon asked for a **Project Hours** field: the estimate of how long the whole project will take. Added a blank numbers column after Priority: `numeric_mm9y7dh4` on the tracker, `numeric_mm9yrghy` on the archive. Not filled, not yet on the dashboard. The per-person columns were not changed, so the unit mismatch above is still open (the team's large entries may really be project totals that belong in Project Hours).
+- Sharon asked for a **refresh of all hours** on the live tracker, including Project Hours. Overwrote all 47 items:
+  - Per-person (weekly): first assigned person with an hours column gets Critical 8, High 6, Medium 4, Low 2, none 3; other cells cleared; Use Tax Analysis/SAAS Review = Matt 10 + Sharon 5. Weekly totals now Sharon 63, Matt 58, Amanda 58, Dave 50.
+  - Project Hours: weekly figure x 20 weeks (Critical 160, High 120, Medium 80, Low 40, none 60), my assumption since the previews had none. Board total 4,400.
+  - **Previous values are saved in `Hours backup 2026-12-11.md`.** By the time of the refresh the team had already replaced the project-sized per-person entries with weekly-sized ones, including helper hours on about 9 shared items (e.g. Sales Tax Risk Review 5/10/10/5) and Project Hours such as 800 for Alignment of sales tax filings. Those were overwritten and can be restored from the backup.
+  - Two items were Complete at the time (Prepare for SaaS law changes in CO and CA; Factura) and will auto-archive.
 - **Still open:** the team enters hour estimates; delete preview board 18443680164 and preview dashboards 40923856 and 40922306 when no longer needed.
 
 ## Open ideas / next steps
